@@ -1,0 +1,2 @@
+Regardless of other policies and guidelines that may amend it later, the following currently applies to the use of machine-generated text from large language models on Wikipedia 
+Large language model output, if used on Wikipedia, must be manually checked for accuracy (including references it generates), and its use (including which model) must be disclosed by the editor; text added in violation of this policy may be summarily removed.
